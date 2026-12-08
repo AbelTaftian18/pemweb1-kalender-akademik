@@ -85,7 +85,7 @@ Karena proyek ini menggunakan fitur AJAX untuk membaca file lokal `data/jadwal.j
 
  🌐 Tautan Publikasi & Video Tutorial
 
-- Live Website (GitHub Pages): `[Tempel Tautan GitHub Pages Anda di sini, misal: https://username.github.io/unpam-chrono/]`
+- Live Website (GitHub Pages): `[https://github.com/AbelTaftian18/pemweb1-kalender-akademik]`
 - Video Tutorial & Demonstrasi (±30 Menit): `[Tempel Tautan Google Drive / YouTube Unlisted Anda di sini]` (Pastikan akses tautan sudah diatur ke Publik / Siapa saja yang memiliki tautan dapat melihat)
 
 
