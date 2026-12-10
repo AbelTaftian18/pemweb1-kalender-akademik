@@ -1,0 +1,170 @@
+[
+  {
+    "id": 1,
+    "judul": "Pembayaran & Registrasi Susulan Semester Gasal",
+    "kategori": "registrasi",
+    "tanggal_mulai": "2026-09-01",
+    "tanggal_selesai": "2026-09-05",
+    "deskripsi": "Kesempatan terakhir pembayaran dan registrasi ulang mahasiswa lama semester gasal 2026/2027."
+  },
+  {
+    "id": 2,
+    "judul": "Awal Perkuliahan Semester Gasal 2026/2027",
+    "kategori": "kuliah",
+    "tanggal_mulai": "2026-09-07",
+    "tanggal_selesai": "2026-09-07",
+    "deskripsi": "Hari pertama perkuliahan semester gasal untuk seluruh program studi."
+  },
+  {
+    "id": 3,
+    "judul": "PMB Gelombang III - Pendaftaran",
+    "kategori": "pmb",
+    "tanggal_mulai": "2026-09-08",
+    "tanggal_selesai": "2026-09-18",
+    "deskripsi": "Pendaftaran calon mahasiswa baru jalur reguler gelombang III."
+  },
+  {
+    "id": 4,
+    "judul": "PMB Gelombang III - Tes & Seleksi",
+    "kategori": "pmb",
+    "tanggal_mulai": "2026-09-21",
+    "tanggal_selesai": "2026-09-25",
+    "deskripsi": "Pelaksanaan tes seleksi calon mahasiswa baru."
+  },
+  {
+    "id": 5,
+    "judul": "Pengumuman Hasil Seleksi PMB Gelombang III",
+    "kategori": "pmb",
+    "tanggal_mulai": "2026-09-30",
+    "tanggal_selesai": "2026-09-30",
+    "deskripsi": "Hasil seleksi diumumkan melalui portal PMB."
+  },
+  {
+    "id": 6,
+    "judul": "Pembayaran & Registrasi Mahasiswa Baru Gelombang III",
+    "kategori": "registrasi",
+    "tanggal_mulai": "2026-10-01",
+    "tanggal_selesai": "2026-10-09",
+    "deskripsi": "Pembayaran biaya pendidikan dan daftar ulang mahasiswa baru."
+  },
+  {
+    "id": 7,
+    "judul": "Pengumpulan Materi & Soal UTS oleh Dosen",
+    "kategori": "tugas",
+    "tanggal_mulai": "2026-10-12",
+    "tanggal_selesai": "2026-10-16",
+    "deskripsi": "Dosen menyerahkan soal UTS ke program studi."
+  },
+  {
+    "id": 8,
+    "judul": "Ujian Tengah Semester (UTS)",
+    "kategori": "ujian",
+    "tanggal_mulai": "2026-10-26",
+    "tanggal_selesai": "2026-11-06",
+    "deskripsi": "UTS seluruh program studi. Bawa kartu ujian dan KTM."
+  },
+  {
+    "id": 9,
+    "judul": "Input Nilai UTS oleh Dosen",
+    "kategori": "tugas",
+    "tanggal_mulai": "2026-11-09",
+    "tanggal_selesai": "2026-11-13",
+    "deskripsi": "Batas penginputan nilai UTS pada sistem akademik."
+  },
+  {
+    "id": 10,
+    "judul": "PMB Gelombang IV - Pendaftaran",
+    "kategori": "pmb",
+    "tanggal_mulai": "2026-11-16",
+    "tanggal_selesai": "2026-11-27",
+    "deskripsi": "Pendaftaran calon mahasiswa baru gelombang IV."
+  },
+  {
+    "id": 11,
+    "judul": "Pengumpulan Soal UAS oleh Dosen",
+    "kategori": "tugas",
+    "tanggal_mulai": "2026-12-01",
+    "tanggal_selesai": "2026-12-04",
+    "deskripsi": "Dosen menyerahkan soal dan kisi-kisi UAS."
+  },
+  {
+    "id": 12,
+    "judul": "Pembayaran & Registrasi Mahasiswa Baru Gelombang IV",
+    "kategori": "registrasi",
+    "tanggal_mulai": "2026-12-07",
+    "tanggal_selesai": "2026-12-11",
+    "deskripsi": "Daftar ulang mahasiswa baru gelombang IV."
+  },
+  {
+    "id": 13,
+    "judul": "Ujian Akhir Semester (UAS)",
+    "kategori": "ujian",
+    "tanggal_mulai": "2026-12-14",
+    "tanggal_selesai": "2026-12-23",
+    "deskripsi": "UAS semester gasal 2026/2027. Cek jadwal ruang di portal akademik."
+  },
+  {
+    "id": 14,
+    "judul": "Hari Raya Natal",
+    "kategori": "libur",
+    "tanggal_mulai": "2026-12-25",
+    "tanggal_selesai": "2026-12-25",
+    "deskripsi": "Libur nasional keagamaan."
+  },
+  {
+    "id": 15,
+    "judul": "Tahun Baru 2027",
+    "kategori": "libur",
+    "tanggal_mulai": "2027-01-01",
+    "tanggal_selesai": "2027-01-01",
+    "deskripsi": "Libur nasional Tahun Baru Masehi."
+  },
+  {
+    "id": 16,
+    "judul": "Input Nilai UAS oleh Dosen",
+    "kategori": "tugas",
+    "tanggal_mulai": "2027-01-04",
+    "tanggal_selesai": "2027-01-15",
+    "deskripsi": "Batas akhir penginputan nilai UAS dan penyerahan berita acara."
+  },
+  {
+    "id": 17,
+    "judul": "Pembayaran & Registrasi Semester Genap",
+    "kategori": "registrasi",
+    "tanggal_mulai": "2027-01-18",
+    "tanggal_selesai": "2027-01-29",
+    "deskripsi": "Pembayaran biaya pendidikan dan registrasi semester genap 2026/2027."
+  },
+  {
+    "id": 18,
+    "judul": "Pengisian KRS Semester Genap",
+    "kategori": "registrasi",
+    "tanggal_mulai": "2027-02-01",
+    "tanggal_selesai": "2027-02-05",
+    "deskripsi": "Pengisian dan validasi KRS bersama dosen pembimbing akademik."
+  },
+  {
+    "id": 19,
+    "judul": "Tahun Baru Imlek 2578",
+    "kategori": "libur",
+    "tanggal_mulai": "2027-02-06",
+    "tanggal_selesai": "2027-02-06",
+    "deskripsi": "Libur nasional keagamaan."
+  },
+  {
+    "id": 20,
+    "judul": "PMB Gelombang V - Pendaftaran",
+    "kategori": "pmb",
+    "tanggal_mulai": "2027-02-08",
+    "tanggal_selesai": "2027-02-19",
+    "deskripsi": "Pendaftaran calon mahasiswa baru gelombang V."
+  },
+  {
+    "id": 21,
+    "judul": "Awal Perkuliahan Semester Genap 2026/2027",
+    "kategori": "kuliah",
+    "tanggal_mulai": "2027-02-22",
+    "tanggal_selesai": "2027-02-22",
+    "deskripsi": "Hari pertama perkuliahan semester genap."
+  }
+]
