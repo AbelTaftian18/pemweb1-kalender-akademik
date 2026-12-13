@@ -98,7 +98,7 @@ Proyek ini dapat dijalankan secara langsung melalui tautan **GitHub Pages** atau
 
 * **Live Website (GitHub Pages):** <https://abeltaftian18.github.io/pemweb1-kalender-akademik/>
 * **Repository GitHub:** <https://github.com/AbelTaftian18/pemweb1-kalender-akademik>
-* **Video Tutorial & Demonstrasi:** `https://drive.google.com/drive/folders/1jcSnqTOTfdd-707xT663TqKCSn574FRO?usp=drive_link` 
+* **Video Tutorial & Demonstrasi:** `https://drive.google.com/file/d/1v2i7vBcV1cd664WJXIJRUDfJP8y7mncE/view?usp=sharing` 
 
 
 
